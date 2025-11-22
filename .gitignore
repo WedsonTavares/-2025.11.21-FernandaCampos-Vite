@@ -1,0 +1,22 @@
+## Node
+node_modules/
+
+## Vite / Build output
+dist/
+public/output.css
+
+## Env
+.env
+.env.*
+
+## Editor / OS
+.DS_Store
+.vscode/
+*.log
+
+## Misc
+.idea/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+

@@ -1,0 +1,42 @@
+<section id="services" class="work mt-12 xl:mt-[150px] p-12 bg-accent-secondary text-primary relative z-20">
+    <div class="container mx-auto px-6 xl:px-0">
+
+        <div class="mb-24 text-center max-w-3xl mx-auto">
+            <h2 class="mb-4 h2">Tecnologia e conhecimento médico...</h2>
+            <p class="work__subtitle">Tratamentos modernos...</p>
+        </div>
+
+        <div class="grid grid-cols-1 gap-x-[104px] gap-y-[56px] xl:grid-cols-2">
+
+            @@include('./src/components/partials/service-item.html', {
+                img: '01.jpg',
+                title: 'Ultrassom Microfocado (ATRIA 2)',
+                text: 'Indicado para flacidez facial e corporal...',
+                link: 'Agendar avaliação para Ultrassom'
+            })
+
+            @@include('./src/components/partials/service-item.html', {
+                img: '02.jpg',
+                title: 'Toxina Botulínica',
+                text: 'Suaviza linhas de expressão...',
+                link: 'Agendar avaliação para Toxina Botulínica'
+            })
+
+            @@include('./src/components/partials/service-item.html', {
+                img: '03.jpg',
+                title: 'Laser Facial – Plataforma Solon',
+                text: 'Trata manchas, cicatrizes, rosácea...',
+                link: 'Agendar avaliação para Laser Facial'
+            })
+
+            @@include('./src/components/partials/service-item.html', {
+                img: '04.jpg',
+                title: 'Outros procedimentos',
+                text: '• Preenchimento • Bioestimuladores • Fios...',
+                link: 'Agende uma avaliação'
+            })
+
+        </div>
+
+    </div>
+</section>

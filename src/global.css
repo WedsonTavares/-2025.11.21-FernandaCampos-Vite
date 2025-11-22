@@ -1,0 +1,188 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ========================= */
+/*      BASE / TYPOGRAPHY    */
+/* ========================= */
+
+body {
+    @apply font-secondary text-[22px] text-secondary;
+}
+
+a {
+    @apply text-[22px] hover:text-accent transition-all duration-300;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    @apply font-primary text-primary;
+}
+
+.h1 {
+    @apply text-[64px] lg:text-[84px] leading-none;
+}
+
+.h2 {
+    @apply text-[50px] leading-tight;
+}
+
+.h3 {
+    @apply text-[25px];
+}
+
+.btn {
+    @apply h-[75px] px-[30px] transition-all duration-300 text-white rounded-[18px] flex items-center gap-2;
+}
+
+.btn-primary {
+    @apply bg-primary hover:!text-custom;
+}
+
+.btn-accent {
+    @apply bg-accent hover:bg-accent-hover hover:!text-custom;
+}
+
+.nav-is-open {
+    @apply h-[350px] p-6;
+}
+
+/* ========================= */
+/*     SWIPER PAGINATION     */
+/* ========================= */
+
+.swiper-horizontal > .swiper-pagination-bullets .swiper-pagination-bullet,
+.swiper-pagination-horizontal.swiper-pagination-bullets .swiper-pagination-bullet {
+    @apply bg-primary;
+}
+
+/* WRAPPER QUE OCUPA 100% DA TELA */
+.hero-bg-wrapper {
+    width: 100%;
+    background: #f2f6f9; 
+    position: relative;
+    z-index: 1;
+    display: block;
+}
+
+/* HERO CONTEÚDO */
+.hero {
+    max-width: 1600px;
+    margin-inline: auto;
+    position: relative;
+    z-index: 10;
+    background-color: transparent;
+}
+
+/* HERO */
+.bg-hero {
+    position: relative;
+    overflow: hidden;
+}
+
+/* IMAGEM DO HERO */
+.bg-hero::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: min(50%, 780px);
+    height: 100%;
+    background-image: url("assets/hero/fotoHero.jpg");
+    background-size: cover;
+    background-position: center right;
+    background-repeat: no-repeat;
+    z-index: 5;
+    pointer-events: none;
+}
+
+/* TEXTO SEMPRE ACIMA */
+.hero__text {
+    position: relative;
+    z-index: 20;
+}
+
+/* ========================= */
+/*        RESPONSIVIDADE     */
+/* ========================= */
+
+@media (max-width: 1200px) {
+    .bg-hero::after {
+        width: 60%;
+    }
+}
+
+@media (max-width: 1024px) {
+    .bg-hero::after {
+        width: 70%;
+    }
+}
+
+/* MOBILE — imagem atrás do texto*/
+@media (max-width: 768px) {
+  .hero__text {
+      background: transparent !important;
+      backdrop-filter: none !important;
+  }
+}
+
+
+
+
+
+/* Tipografia mobile */
+@media (max-width: 768px) {
+    h1 { font-size: 28px; line-height: 1.12; }
+    h2, .h2 { font-size: 20px; line-height: 1.2; }
+    h3, .h3 { font-size: 16px; line-height: 1.25; }
+    .hero__text p,
+    .work__subtitle,
+    .news__subtitle { font-size: 14px; }
+}
+
+/* NAV SEMPRE ACIMA */
+header {
+    z-index: 200 !important;
+    position: sticky;
+    top: 0;
+}
+
+/* TODAS AS SEÇÕES ABAIXO DO HERO */
+section {
+    position: relative;
+    z-index: 5;
+}
+
+
+/* 1 — Remove barra branca lateral */
+html, body {
+    overflow-x: hidden !important;
+}
+
+/* 2 — Evita que o wrapper do hero estoure largura */
+.hero-bg-wrapper {
+    max-width: 100% !important;
+    overflow-x: hidden !important;
+}
+
+/* 3 — Aumenta o espaço abaixo do botão no mobile */
+@media (max-width: 768px) {
+    #hero a.btn {
+        margin-top: 20px !important;
+        margin-bottom: 40px !important;
+    }
+}
+
+/* 4 — FOTO DO HERO APARECE NO MOBILE FOSCA ATRÁS DO TEXTO */
+@media (max-width: 768px) {
+  .bg-hero::after {
+      opacity: 0.35 !important;
+      filter: blur(1.5px) !important;
+      background-position: top center !important;
+  }
+}
+

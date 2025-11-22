@@ -1,0 +1,46 @@
+<section id="procedures-gallery"
+    class="testimonial mt-[80px] xl:mt-[200px] relative z-20 bg-accent-secondary text-white">
+    <div class="container mx-auto px-6 xl:px-0">
+        <div class="flex flex-col items-center pt-[88px] pb-[40px]">
+
+            <div class="text-center max-w-3xl mx-auto mb-8">
+                <p class="text-secondary font-medium text-[18px] lg:text-[22px] leading-relaxed">
+                    Essas preocupações têm solução quando tratadas com cuidado e tecnologia de ponta.
+                </p>
+            </div>
+
+            <div class="w-full">
+                <div class="testimonial__slider swiper h-[400px]">
+                    <div class="swiper-wrapper">
+
+                        <!-- Slides (idênticos ao original) -->
+                        @@loop('./src/components/partials/proc-slide.html', [
+                            {img: '01.jpg'},
+                            {img: '02.jpg'},
+                            {img: '03.jpg'},
+                            {img: '05.jpeg'},
+                            {img: '07.jpeg'},
+                            {img: '08.jpeg'},
+                            {img: '09.jpeg'},
+                            {img: '10.jpeg'},
+                            {img: '11.jpeg'},
+                            {img: '12.jpeg'},
+                            {img: '13.jpeg'}
+                        ])
+
+                    </div>
+
+                    <div class="swiper-pagination"></div>
+                </div>
+            </div>
+
+            <div class="mt-6 text-center">
+                <a href="#services" class="btn btn-primary inline-flex items-center gap-2">
+                    Descubra o tratamento ideal para você
+                    <i class="ri-arrow-right-line text-custom"></i>
+                </a>
+            </div>
+
+        </div>
+    </div>
+</section>
